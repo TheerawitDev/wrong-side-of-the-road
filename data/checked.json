@@ -1,0 +1,1185 @@
+[
+ {
+  "round": 1,
+  "rank": 1,
+  "road": "Soi Sukhumvit 55",
+  "lat": 13.738622,
+  "lon": 100.584226,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.738992,
+    "lon": 100.584347
+   },
+   {
+    "kind": "painted",
+    "lat": 13.73771,
+    "lon": 100.583897
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 2,
+  "road": "Sirindhorn Road",
+  "lat": 13.786816,
+  "lon": 100.487698,
+  "found": [],
+  "status": "none",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 3,
+  "road": "Din Daeng Road",
+  "lat": 13.761837,
+  "lon": 100.552211,
+  "found": [
+   {
+    "kind": "footbridge",
+    "lat": 13.762628,
+    "lon": 100.550651
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 4,
+  "road": "Rama IX Road",
+  "lat": 13.749843,
+  "lon": 100.598,
+  "found": [],
+  "status": "unclear",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 5,
+  "road": "At Narong Road",
+  "lat": 13.711969,
+  "lon": 100.576894,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.711099,
+    "lon": 100.578948
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 6,
+  "road": "Sukhumvit 71 Road",
+  "lat": 13.726859,
+  "lon": 100.595936,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.725666,
+    "lon": 100.59588
+   },
+   {
+    "kind": "footbridge",
+    "lat": 13.727943,
+    "lon": 100.595983
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 7,
+  "road": "Charan Sanit Wong Road",
+  "lat": 13.788464,
+  "lon": 100.500529,
+  "found": [],
+  "status": "unclear",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 8,
+  "road": "Sukhumvit Road",
+  "lat": 13.727656,
+  "lon": 100.57377,
+  "found": [],
+  "status": "unclear",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 9,
+  "road": "Suea Pa Road",
+  "lat": 13.746101,
+  "lon": 100.509771,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.745531,
+    "lon": 100.50933
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 10,
+  "road": "Itsaraphap Road",
+  "lat": 13.734444,
+  "lon": 100.490066,
+  "found": [
+   {
+    "kind": "footbridge",
+    "lat": 13.733677,
+    "lon": 100.491038
+   },
+   {
+    "kind": "footbridge",
+    "lat": 13.735439,
+    "lon": 100.48876
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 11,
+  "road": "Sunthon Kosa Road",
+  "lat": 13.716664,
+  "lon": 100.560461,
+  "found": [
+   {
+    "kind": "footbridge",
+    "lat": 13.717499,
+    "lon": 100.558463
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 12,
+  "road": "Rama III Road",
+  "lat": 13.716592,
+  "lon": 100.55702,
+  "found": [
+   {
+    "kind": "footbridge",
+    "lat": 13.715761,
+    "lon": 100.556184
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 13,
+  "road": "Vibhavadi Rangsit Road",
+  "lat": 13.792215,
+  "lon": 100.561249,
+  "found": [],
+  "status": "unclear",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 14,
+  "road": "Si Ayutthaya Road",
+  "lat": 13.769049,
+  "lon": 100.509652,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.76939,
+    "lon": 100.508896
+   },
+   {
+    "kind": "painted",
+    "lat": 13.768992,
+    "lon": 100.509778
+   },
+   {
+    "kind": "painted",
+    "lat": 13.76809,
+    "lon": 100.511877
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 15,
+  "road": "Asok-Din Daeng Road",
+  "lat": 13.753739,
+  "lon": 100.564396,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.755881,
+    "lon": 100.564854
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 16,
+  "road": "Wisut Kasat Road",
+  "lat": 13.764007,
+  "lon": 100.503358,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.762437,
+    "lon": 100.504276
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 17,
+  "road": "Somdet Phra Chao Taksin Road",
+  "lat": 13.707302,
+  "lon": 100.486661,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.706944,
+    "lon": 100.486532
+   },
+   {
+    "kind": "painted",
+    "lat": 13.709863,
+    "lon": 100.487486
+   },
+   {
+    "kind": "painted",
+    "lat": 13.704887,
+    "lon": 100.485804
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 18,
+  "road": "Sam Sen Road",
+  "lat": 13.784128,
+  "lon": 100.511165,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.78534,
+    "lon": 100.511785
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 19,
+  "road": "Soi Sukhumvit 55",
+  "lat": 13.734327,
+  "lon": 100.582736,
+  "found": [],
+  "status": "none",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 20,
+  "road": "Sam Sen Road",
+  "lat": 13.793775,
+  "lon": 100.518174,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.7943,
+    "lon": 100.518655
+   },
+   {
+    "kind": "painted",
+    "lat": 13.793425,
+    "lon": 100.517853
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 21,
+  "road": "Rama V Road",
+  "lat": 13.785122,
+  "lon": 100.525384,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.783331,
+    "lon": 100.524397
+   },
+   {
+    "kind": "painted",
+    "lat": 13.784922,
+    "lon": 100.525276
+   },
+   {
+    "kind": "painted",
+    "lat": 13.786426,
+    "lon": 100.526088
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 22,
+  "road": "Krung Kasem Road",
+  "lat": 13.761639,
+  "lon": 100.511097,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.760184,
+    "lon": 100.512591
+   },
+   {
+    "kind": "painted",
+    "lat": 13.761394,
+    "lon": 100.511343
+   },
+   {
+    "kind": "painted",
+    "lat": 13.763117,
+    "lon": 100.509616
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 23,
+  "road": "Charan Sanit Wong Road",
+  "lat": 13.782709,
+  "lon": 100.491342,
+  "found": [],
+  "status": "unclear",
+  "close": false
+ },
+ {
+  "round": 1,
+  "rank": 24,
+  "road": "Asok-Din Daeng Road",
+  "lat": 13.757104,
+  "lon": 100.557915,
+  "found": [
+   {
+    "kind": "footbridge",
+    "lat": 13.758014,
+    "lon": 100.557169
+   },
+   {
+    "kind": "footbridge",
+    "lat": 13.756986,
+    "lon": 100.558079
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 11,
+  "road": "Ratchadamri Road",
+  "lat": 13.731494,
+  "lon": 100.537511,
+  "found": [
+   {
+    "kind": "footbridge",
+    "lat": 13.733716,
+    "lon": 100.538351
+   },
+   {
+    "kind": "painted",
+    "lat": 13.729822,
+    "lon": 100.536808
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 12,
+  "road": "Rama IX Road",
+  "lat": 13.750711,
+  "lon": 100.595353,
+  "found": [],
+  "status": "unclear",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 13,
+  "road": "Soi Sukhumvit 55",
+  "lat": 13.728797,
+  "lon": 100.580939,
+  "found": [],
+  "status": "unclear",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 14,
+  "road": "Ratchadamri Road",
+  "lat": 13.742113,
+  "lon": 100.539804,
+  "found": [],
+  "status": "unclear",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 15,
+  "road": "Nakhon Chai Si Road",
+  "lat": 13.77737,
+  "lon": 100.526196,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.77851,
+    "lon": 100.524146
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 16,
+  "road": "Ratchawithi Road",
+  "lat": 13.763819,
+  "lon": 100.54092,
+  "found": [
+   {
+    "kind": "footbridge",
+    "lat": 13.764533,
+    "lon": 100.539333
+   },
+   {
+    "kind": "painted",
+    "lat": 13.763003,
+    "lon": 100.54258
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 17,
+  "road": "Sukhumvit Road",
+  "lat": 13.717516,
+  "lon": 100.587878,
+  "found": [
+   {
+    "kind": "footbridge",
+    "lat": 13.717452,
+    "lon": 100.587968
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 18,
+  "road": "Charan Sanit Wong Road",
+  "lat": 13.786251,
+  "lon": 100.496975,
+  "found": [],
+  "status": "unclear",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 19,
+  "road": "Witthayu Road",
+  "lat": 13.730312,
+  "lon": 100.545268,
+  "found": [
+   {
+    "kind": "footbridge",
+    "lat": 13.732059,
+    "lon": 100.545573
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 20,
+  "road": "Sunthon Kosa Road",
+  "lat": 13.715518,
+  "lon": 100.5633,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.714777,
+    "lon": 100.565108
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 21,
+  "road": "Phaya Thai Road",
+  "lat": 13.759342,
+  "lon": 100.535252,
+  "found": [],
+  "status": "unclear",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 22,
+  "road": "Pracha Rat Sai 1 Road",
+  "lat": 13.798413,
+  "lon": 100.521356,
+  "found": [
+   {
+    "kind": "footbridge",
+    "lat": 13.797916,
+    "lon": 100.52138
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 23,
+  "road": "Rama IV Road",
+  "lat": 13.719059,
+  "lon": 100.563474,
+  "found": [
+   {
+    "kind": "footbridge",
+    "lat": 13.719703,
+    "lon": 100.565041
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 24,
+  "road": "Sukhumvit Road",
+  "lat": 13.734238,
+  "lon": 100.564418,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.733553,
+    "lon": 100.565395
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 25,
+  "road": "Rama V Road",
+  "lat": 13.769177,
+  "lon": 100.516685,
+  "found": [],
+  "status": "unclear",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 26,
+  "road": "Charan Sanit Wong Road",
+  "lat": 13.794703,
+  "lon": 100.506693,
+  "found": [],
+  "status": "unclear",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 27,
+  "road": "Somdet Phra Pinklao Road",
+  "lat": 13.763982,
+  "lon": 100.489427,
+  "found": [
+   {
+    "kind": "footbridge",
+    "lat": 13.765346,
+    "lon": 100.488406
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 28,
+  "road": "Somdet Phra Chao Taksin Road",
+  "lat": 13.714081,
+  "lon": 100.488799,
+  "found": [
+   {
+    "kind": "footbridge",
+    "lat": 13.716474,
+    "lon": 100.489618
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 30,
+  "road": "Rama IX Road",
+  "lat": 13.75566,
+  "lon": 100.571781,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.755726,
+    "lon": 100.570924
+   },
+   {
+    "kind": "painted",
+    "lat": 13.755542,
+    "lon": 100.573571
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 31,
+  "road": "Asok-Din Daeng Road",
+  "lat": 13.756372,
+  "lon": 100.562203,
+  "found": [],
+  "status": "unclear",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 32,
+  "road": "Techawanit Road",
+  "lat": 13.794817,
+  "lon": 100.530662,
+  "found": [],
+  "status": "none",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 33,
+  "road": "Si Lom Road",
+  "lat": 13.724491,
+  "lon": 100.523136,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.725409,
+    "lon": 100.525668
+   },
+   {
+    "kind": "painted",
+    "lat": 13.725318,
+    "lon": 100.525406
+   },
+   {
+    "kind": "painted",
+    "lat": 13.724876,
+    "lon": 100.524193
+   },
+   {
+    "kind": "painted",
+    "lat": 13.724041,
+    "lon": 100.521876
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 34,
+  "road": "Worachak Road",
+  "lat": 13.751254,
+  "lon": 100.508428,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.750852,
+    "lon": 100.508238
+   },
+   {
+    "kind": "painted",
+    "lat": 13.749314,
+    "lon": 100.507543
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 2,
+  "rank": 36,
+  "road": "Sam Sen Road",
+  "lat": 13.790543,
+  "lon": 100.515444,
+  "found": [
+   {
+    "kind": "footbridge",
+    "lat": 13.790469,
+    "lon": 100.515391
+   },
+   {
+    "kind": "footbridge",
+    "lat": 13.789498,
+    "lon": 100.514713
+   },
+   {
+    "kind": "footbridge",
+    "lat": 13.789272,
+    "lon": 100.51456
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 3,
+  "rank": 30,
+  "road": "Sukhumvit Road",
+  "lat": 13.726118,
+  "lon": 100.575715,
+  "found": [
+   {
+    "kind": "footbridge",
+    "lat": 13.724911,
+    "lon": 100.57747
+   }
+  ],
+  "status": "has crossing",
+  "close": false
+ },
+ {
+  "round": 4,
+  "rank": 1,
+  "close": true,
+  "road": "Sirindhorn Road",
+  "lat": 13.786628,
+  "lon": 100.488665,
+  "found": [],
+  "status": "none"
+ },
+ {
+  "round": 4,
+  "rank": 2,
+  "close": true,
+  "road": "At Narong Road",
+  "lat": 13.711969,
+  "lon": 100.576894,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.712023,
+    "lon": 100.576767
+   }
+  ],
+  "status": "has crossing"
+ },
+ {
+  "round": 4,
+  "rank": 3,
+  "close": true,
+  "road": "Asok-Din Daeng Road",
+  "lat": 13.753739,
+  "lon": 100.564396,
+  "found": [],
+  "status": "unclear"
+ },
+ {
+  "round": 4,
+  "rank": 4,
+  "close": true,
+  "road": "Soi Sukhumvit 55",
+  "lat": 13.733702,
+  "lon": 100.582517,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.733205,
+    "lon": 100.582345
+   }
+  ],
+  "status": "has crossing"
+ },
+ {
+  "round": 4,
+  "rank": 5,
+  "close": true,
+  "road": "Sunthon Kosa Road",
+  "lat": 13.716664,
+  "lon": 100.560461,
+  "found": [],
+  "status": "none"
+ },
+ {
+  "round": 4,
+  "rank": 6,
+  "close": true,
+  "road": "Ratchadamri Road",
+  "lat": 13.731494,
+  "lon": 100.537511,
+  "found": [],
+  "status": "unclear"
+ },
+ {
+  "round": 4,
+  "rank": 7,
+  "close": true,
+  "road": "Nakhon Chai Si Road",
+  "lat": 13.77737,
+  "lon": 100.526196,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.777477,
+    "lon": 100.526003
+   }
+  ],
+  "status": "has crossing"
+ },
+ {
+  "round": 4,
+  "rank": 8,
+  "close": true,
+  "road": "Sirindhorn Road",
+  "lat": 13.787653,
+  "lon": 100.485646,
+  "found": [],
+  "status": "none"
+ },
+ {
+  "round": 4,
+  "rank": 9,
+  "close": true,
+  "road": "Ratchawithi Road",
+  "lat": 13.763818,
+  "lon": 100.540923,
+  "found": [],
+  "status": "none"
+ },
+ {
+  "round": 4,
+  "rank": 10,
+  "close": true,
+  "road": "Sukhumvit Road",
+  "lat": 13.726831,
+  "lon": 100.574714,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.726746,
+    "lon": 100.574834
+   }
+  ],
+  "status": "has crossing"
+ },
+ {
+  "round": 4,
+  "rank": 11,
+  "close": true,
+  "road": "Witthayu Road",
+  "lat": 13.730312,
+  "lon": 100.545268,
+  "found": [],
+  "status": "unclear"
+ },
+ {
+  "round": 4,
+  "rank": 12,
+  "close": true,
+  "road": "Vibhavadi Rangsit Road",
+  "lat": 13.789386,
+  "lon": 100.5612,
+  "found": [],
+  "status": "unclear"
+ },
+ {
+  "round": 4,
+  "rank": 13,
+  "close": true,
+  "road": "Rama IV Road",
+  "lat": 13.719059,
+  "lon": 100.563474,
+  "found": [],
+  "status": "none"
+ },
+ {
+  "round": 4,
+  "rank": 14,
+  "close": true,
+  "road": "Charan Sanit Wong Road",
+  "lat": 13.790113,
+  "lon": 100.502998,
+  "found": [],
+  "status": "unclear"
+ },
+ {
+  "round": 4,
+  "rank": 15,
+  "close": true,
+  "road": "Somdet Phra Pinklao Road",
+  "lat": 13.763982,
+  "lon": 100.489427,
+  "found": [],
+  "status": "unclear"
+ },
+ {
+  "round": 4,
+  "rank": 16,
+  "close": true,
+  "road": "Somdet Phra Chao Taksin Road",
+  "lat": 13.714081,
+  "lon": 100.488799,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.71499,
+    "lon": 100.489109
+   }
+  ],
+  "status": "has crossing"
+ },
+ {
+  "round": 4,
+  "rank": 17,
+  "close": true,
+  "road": "Din Daeng Road",
+  "lat": 13.761405,
+  "lon": 100.553176,
+  "found": [],
+  "status": "none"
+ },
+ {
+  "round": 4,
+  "rank": 18,
+  "close": true,
+  "road": "Sunthon Kosa Road",
+  "lat": 13.715518,
+  "lon": 100.5633,
+  "found": [],
+  "status": "none"
+ },
+ {
+  "round": 4,
+  "rank": 19,
+  "close": true,
+  "road": "Techawanit Road",
+  "lat": 13.794818,
+  "lon": 100.530663,
+  "found": [],
+  "status": "none"
+ },
+ {
+  "round": 4,
+  "rank": 20,
+  "close": true,
+  "road": "Vibhavadi Rangsit Road",
+  "lat": 13.795196,
+  "lon": 100.560963,
+  "found": [],
+  "status": "unclear"
+ },
+ {
+  "round": 5,
+  "rank": 9,
+  "close": true,
+  "road": "Wisut Kasat Road",
+  "lat": 13.764007,
+  "lon": 100.503358,
+  "found": [],
+  "status": "unclear"
+ },
+ {
+  "round": 5,
+  "rank": 10,
+  "close": true,
+  "road": "Ratchadaphisek Road",
+  "lat": 13.703261,
+  "lon": 100.542912,
+  "found": [],
+  "status": "unclear"
+ },
+ {
+  "round": 5,
+  "rank": 11,
+  "close": true,
+  "road": "Ratchawithi Road",
+  "lat": 13.769848,
+  "lon": 100.527205,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.770336,
+    "lon": 100.526291
+   }
+  ],
+  "status": "has crossing"
+ },
+ {
+  "round": 5,
+  "rank": 12,
+  "close": true,
+  "road": "Vibhavadi Rangsit Road",
+  "lat": 13.799638,
+  "lon": 100.560621,
+  "found": [],
+  "status": "unclear"
+ },
+ {
+  "round": 5,
+  "rank": 13,
+  "close": true,
+  "road": "Phitsanulok Road",
+  "lat": 13.758898,
+  "lon": 100.518815,
+  "found": [],
+  "status": "none"
+ },
+ {
+  "round": 5,
+  "rank": 14,
+  "close": true,
+  "road": "Mahaisawan Road",
+  "lat": 13.703728,
+  "lon": 100.487534,
+  "found": [],
+  "status": "unclear"
+ },
+ {
+  "round": 5,
+  "rank": 15,
+  "close": true,
+  "road": "Rama V Road",
+  "lat": 13.782311,
+  "lon": 100.523839,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.783203,
+    "lon": 100.52433
+   }
+  ],
+  "status": "has crossing"
+ },
+ {
+  "round": 5,
+  "rank": 16,
+  "close": true,
+  "road": "Rama IX Road",
+  "lat": 13.755293,
+  "lon": 100.575742,
+  "found": [],
+  "status": "unclear"
+ },
+ {
+  "round": 5,
+  "rank": 17,
+  "close": true,
+  "road": "Sam Sen Road",
+  "lat": 13.76391,
+  "lon": 100.499315,
+  "found": [],
+  "status": "none"
+ },
+ {
+  "round": 5,
+  "rank": 18,
+  "close": true,
+  "road": "Sukhumvit Road",
+  "lat": 13.734238,
+  "lon": 100.564418,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.733548,
+    "lon": 100.565403
+   }
+  ],
+  "status": "has crossing"
+ },
+ {
+  "round": 5,
+  "rank": 19,
+  "close": true,
+  "road": "Nakhon Chai Si Road",
+  "lat": 13.775568,
+  "lon": 100.529753,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.775091,
+    "lon": 100.530932
+   }
+  ],
+  "status": "has crossing"
+ },
+ {
+  "round": 5,
+  "rank": 20,
+  "close": true,
+  "road": "Sukhumvit Road",
+  "lat": 13.726118,
+  "lon": 100.575715,
+  "found": [
+   {
+    "kind": "painted",
+    "lat": 13.725902,
+    "lon": 100.576023
+   },
+   {
+    "kind": "painted",
+    "lat": 13.726741,
+    "lon": 100.57484
+   }
+  ],
+  "status": "has crossing"
+ }
+]

@@ -1,0 +1,487 @@
+{
+ "mean_before": 200.37672849915683,
+ "over400_before": 72,
+ "sites": [
+  {
+   "rank": 1,
+   "road": "Soi Sukhumvit 55",
+   "lat": 13.738622,
+   "lon": 100.584226,
+   "saves": 3919,
+   "stops": 4,
+   "status": "not checked",
+   "names": [
+    "ตรงข้าม สน.ทองหล่อ",
+    "รพ.คามิลเลี่ยน"
+   ]
+  },
+  {
+   "rank": 2,
+   "road": "Sirindhorn Road",
+   "lat": 13.786816,
+   "lon": 100.487698,
+   "saves": 2215,
+   "stops": 3,
+   "status": "not checked",
+   "names": []
+  },
+  {
+   "rank": 3,
+   "road": "Din Daeng Road",
+   "lat": 13.761837,
+   "lon": 100.552211,
+   "saves": 2094,
+   "stops": 4,
+   "status": "not checked",
+   "names": [
+    "Piboon Prachasan School",
+    "Opposite Piboon Prachasan School",
+    "Rajanukul Institute",
+    "Din Daeng Flat (Building 5)"
+   ]
+  },
+  {
+   "rank": 4,
+   "road": "Rama IX Road",
+   "lat": 13.749843,
+   "lon": 100.598,
+   "saves": 2089,
+   "stops": 2,
+   "status": "not checked",
+   "names": []
+  },
+  {
+   "rank": 5,
+   "road": "At Narong Road",
+   "lat": 13.711969,
+   "lon": 100.576894,
+   "saves": 1803,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "Opposite Pattana Housing 4-5-6",
+    "Pattana Housing 4-5-6"
+   ]
+  },
+  {
+   "rank": 6,
+   "road": "Sukhumvit 71 Road",
+   "lat": 13.726859,
+   "lon": 100.595936,
+   "saves": 1500,
+   "stops": 1,
+   "status": "not checked",
+   "names": []
+  },
+  {
+   "rank": 7,
+   "road": "Charan Sanit Wong Road",
+   "lat": 13.788464,
+   "lon": 100.500529,
+   "saves": 1206,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "โรงเรียนบูรณวิทย์",
+    "Tesco Lotus Charan Sanit Wong"
+   ]
+  },
+  {
+   "rank": 8,
+   "road": "Sukhumvit Road",
+   "lat": 13.727656,
+   "lon": 100.57377,
+   "saves": 1173,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "Philippines Embassy"
+   ]
+  },
+  {
+   "rank": 9,
+   "road": "Suea Pa Road",
+   "lat": 13.746104,
+   "lon": 100.509773,
+   "saves": 1133,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "Sueapa (Klang Hospital)",
+    "Opposite Klang Hospital"
+   ]
+  },
+  {
+   "rank": 10,
+   "road": "Itsaraphap Road",
+   "lat": 13.734444,
+   "lon": 100.490066,
+   "saves": 1132,
+   "stops": 2,
+   "status": "not checked",
+   "names": []
+  },
+  {
+   "rank": 11,
+   "road": "Sunthon Kosa Road",
+   "lat": 13.716664,
+   "lon": 100.560461,
+   "saves": 1130,
+   "stops": 3,
+   "status": "not checked",
+   "names": [
+    "Opposite PAT Stadium",
+    "PAT Stadium (Stop 1)",
+    "PAT Stadium (Stop 2)"
+   ]
+  },
+  {
+   "rank": 12,
+   "road": "Rama III Road",
+   "lat": 13.716592,
+   "lon": 100.55702,
+   "saves": 1118,
+   "stops": 1,
+   "status": "not checked",
+   "names": [
+    "ตรงข้ามตลาดปีนัง"
+   ]
+  },
+  {
+   "rank": 13,
+   "road": "Vibhavadi Rangsit Road",
+   "lat": 13.792215,
+   "lon": 100.561249,
+   "saves": 1096,
+   "stops": 2,
+   "status": "not checked",
+   "names": []
+  },
+  {
+   "rank": 14,
+   "road": "Si Ayutthaya Road",
+   "lat": 13.769049,
+   "lon": 100.509652,
+   "saves": 1077,
+   "stops": 2,
+   "status": "not checked",
+   "names": []
+  },
+  {
+   "rank": 15,
+   "road": "Asok-Din Daeng Road",
+   "lat": 13.753739,
+   "lon": 100.564396,
+   "saves": 1034,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "ใต้ทางด่วนอโศก",
+    "ใต้ทางด่วนอโศก"
+   ]
+  },
+  {
+   "rank": 16,
+   "road": "Wisut Kasat Road",
+   "lat": 13.764007,
+   "lon": 100.503358,
+   "saves": 1030,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "3, ปอ.สาย 9, 49"
+   ]
+  },
+  {
+   "rank": 17,
+   "road": "Somdet Phra Chao Taksin Road",
+   "lat": 13.707302,
+   "lon": 100.486661,
+   "saves": 1005,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "ตรงข้ามซอยโรงแก้ว",
+    "ซอยโรงแก้ว"
+   ]
+  },
+  {
+   "rank": 18,
+   "road": "Sam Sen Road",
+   "lat": 13.784128,
+   "lon": 100.511165,
+   "saves": 965,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "After Si Yan Intersection",
+    "Before Si Yan Intersection"
+   ]
+  },
+  {
+   "rank": 19,
+   "road": "Soi Sukhumvit 55",
+   "lat": 13.734327,
+   "lon": 100.582736,
+   "saves": 919,
+   "stops": 3,
+   "status": "not checked",
+   "names": [
+    "อาคารโฮมเพลส",
+    "ตรงข้าม สน.ทองหล่อ"
+   ]
+  },
+  {
+   "rank": 20,
+   "road": "Sam Sen Road",
+   "lat": 13.793775,
+   "lon": 100.518174,
+   "saves": 874,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "The Parliament",
+    "Opposite The Parliament"
+   ]
+  },
+  {
+   "rank": 21,
+   "road": "Rama V Road",
+   "lat": 13.785122,
+   "lon": 100.525384,
+   "saves": 864,
+   "stops": 3,
+   "status": "not checked",
+   "names": [
+    "Royal Thai Army Printing Office",
+    "Opposite 11th Military Circle (Rama 5 side)",
+    "3rd Infantry Battalion"
+   ]
+  },
+  {
+   "rank": 22,
+   "road": "Krung Kasem Road",
+   "lat": 13.761639,
+   "lon": 100.511097,
+   "saves": 863,
+   "stops": 2,
+   "status": "not checked",
+   "names": []
+  },
+  {
+   "rank": 23,
+   "road": "Charan Sanit Wong Road",
+   "lat": 13.782709,
+   "lon": 100.491342,
+   "saves": 847,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "ซอยร่วมพัฒนา",
+    "วัดเปาโรหิตย์"
+   ]
+  },
+  {
+   "rank": 24,
+   "road": "Asok-Din Daeng Road",
+   "lat": 13.757104,
+   "lon": 100.557915,
+   "saves": 826,
+   "stops": 1,
+   "status": "not checked",
+   "names": []
+  },
+  {
+   "rank": 25,
+   "road": "Ratchadamri Road",
+   "lat": 13.731494,
+   "lon": 100.537511,
+   "saves": 826,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "King Chulalongkorn Memorial Hospital (Ratchadamri side)",
+    "Lumpini Park (West side)"
+   ]
+  },
+  {
+   "rank": 26,
+   "road": "Rama IX Road",
+   "lat": 13.750711,
+   "lon": 100.595353,
+   "saves": 820,
+   "stops": 2,
+   "status": "not checked",
+   "names": []
+  },
+  {
+   "rank": 27,
+   "road": "Soi Sukhumvit 55",
+   "lat": 13.728797,
+   "lon": 100.580939,
+   "saves": 813,
+   "stops": 2,
+   "status": "not checked",
+   "names": []
+  },
+  {
+   "rank": 28,
+   "road": "Ratchadamri Road",
+   "lat": 13.742113,
+   "lon": 100.539804,
+   "saves": 787,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "Police General Hospital"
+   ]
+  },
+  {
+   "rank": 29,
+   "road": "Nakhon Chai Si Road",
+   "lat": 13.77737,
+   "lon": 100.526196,
+   "saves": 755,
+   "stops": 2,
+   "status": "not checked",
+   "names": []
+  },
+  {
+   "rank": 30,
+   "road": "Ratchawithi Road",
+   "lat": 13.763818,
+   "lon": 100.540923,
+   "saves": 717,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "สวนสันติภาพ"
+   ]
+  },
+  {
+   "rank": 31,
+   "road": "Sukhumvit Road",
+   "lat": 13.717516,
+   "lon": 100.587878,
+   "saves": 699,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "Soi Sukhumvit 67"
+   ]
+  },
+  {
+   "rank": 32,
+   "road": "Charan Sanit Wong Road",
+   "lat": 13.786251,
+   "lon": 100.496975,
+   "saves": 677,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "โรงเรียนไทยอาชีวะศึกษา",
+    "บาร์บอสซ่า"
+   ]
+  },
+  {
+   "rank": 33,
+   "road": "Witthayu Road",
+   "lat": 13.730312,
+   "lon": 100.545268,
+   "saves": 671,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "Opposite Embassy of Japan",
+    "Embassy of Japan"
+   ]
+  },
+  {
+   "rank": 34,
+   "road": "Sunthon Kosa Road",
+   "lat": 13.715518,
+   "lon": 100.5633,
+   "saves": 650,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "Sunlakakon Intersection",
+    "Soi Krua Phrik"
+   ]
+  },
+  {
+   "rank": 35,
+   "road": "Phaya Thai Road",
+   "lat": 13.759342,
+   "lon": 100.535252,
+   "saves": 648,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "Opposite Bhumirajanagarindra Hospital",
+    "Bhumirajanagarindra Hospital"
+   ]
+  },
+  {
+   "rank": 36,
+   "road": "Pracha Rat Sai 1 Road",
+   "lat": 13.798413,
+   "lon": 100.521356,
+   "saves": 647,
+   "stops": 1,
+   "status": "not checked",
+   "names": [
+    "Before Kiak Kai Intersection"
+   ]
+  },
+  {
+   "rank": 37,
+   "road": "Rama IV Road",
+   "lat": 13.719059,
+   "lon": 100.563474,
+   "saves": 643,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "22, 45, 45ส, 46ร, 102, 109ร, 113ร, 115ร, 116ร, 149ร, 180, 519, 544ร",
+    "ซอยชัยมงคล 1"
+   ]
+  },
+  {
+   "rank": 38,
+   "road": "Sukhumvit Road",
+   "lat": 13.734238,
+   "lon": 100.564418,
+   "saves": 633,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "Soi Sai Nam Phueng",
+    "Soi Sukhumvit 27"
+   ]
+  },
+  {
+   "rank": 39,
+   "road": "Rama V Road",
+   "lat": 13.769177,
+   "lon": 100.516685,
+   "saves": 616,
+   "stops": 1,
+   "status": "not checked",
+   "names": []
+  },
+  {
+   "rank": 40,
+   "road": "Charan Sanit Wong Road",
+   "lat": 13.794703,
+   "lon": 100.506693,
+   "saves": 612,
+   "stops": 2,
+   "status": "not checked",
+   "names": [
+    "พิบูลย์สินทรัพย์มาร์เกตติ้ง",
+    "Charan Sanit Wong 82"
+   ]
+  }
+ ]
+}

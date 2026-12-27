@@ -1,0 +1,14 @@
+{
+ "stops": 593,
+ "median": 124.2,
+ "over200": 179,
+ "over400": 72,
+ "over400_mapped": 87,
+ "median_mapped": 126.3,
+ "sorted_out": {
+  "one-way or under four lanes": 272,
+  "used": 593,
+  "not beside a main road": 192,
+  "no place to cross found on this road inside the study area": 1
+ }
+}

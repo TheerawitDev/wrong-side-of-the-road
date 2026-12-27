@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Wrong Side of the Road: Bangkok</title>
+<style>
+:root{--ink:#22252b;--mute:#5c626d;--line:#d8dade;--bg:#f3f2ee;--card:#fff;--blue:#1b5fa8;--soft:#e8f0f8;--c1:#f2cf9f;--c2:#e79a4c;--c3:#c9541c;--c4:#7d1d0c}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif;display:grid;grid-template-columns:minmax(0,1fr) 400px}
+#map{position:relative;overflow:hidden;min-height:0}canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}canvas.pick{cursor:crosshair}
+aside{background:var(--card);border-left:1px solid var(--line);overflow-y:auto;padding:22px 22px 30px}h1{font-size:25px;line-height:1.15;margin:0 0 8px}h2{font-size:16px;margin:22px 0 6px}
+p{margin:0 0 10px}.mute{color:var(--mute);font-size:14px}.seg{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #aab1bc;border-radius:8px;overflow:hidden;margin:14px 0 12px}
+.seg button{border:0;border-right:1px solid #aab1bc;background:#fff;font:600 13px/1.25 inherit;font-family:inherit;padding:9px 5px;color:var(--ink);cursor:pointer}.seg button:last-child{border:0}.seg button[aria-pressed=true]{background:var(--blue);color:#fff}
+.big{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin:12px 0}.big b{display:block;font-size:26px;line-height:1.15}.big span{font-size:13px;color:var(--mute);line-height:1.3;display:block}
+:focus-visible{outline:3px solid #7fb0e6;outline-offset:2px}input[type=range]{width:100%;accent-color:var(--blue)}
+.key{position:absolute;left:14px;bottom:14px;background:#fffffff0;border:1px solid var(--line);border-radius:8px;padding:9px 12px;font-size:13px;line-height:1.55}.key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px;border:1px solid #0003}
+.zoom{position:absolute;right:14px;top:14px;display:grid;gap:6px}.zoom button,.btn{border:1px solid #aab1bc;background:#fff;border-radius:7px;font:600 18px/1 inherit;font-family:inherit;width:38px;height:38px;cursor:pointer;color:var(--ink)}.btn{width:auto;height:auto;font-size:14px;padding:8px 13px}
+table{border-collapse:collapse;width:100%;font-size:14px}th{text-align:left;font-size:12.5px;color:var(--mute);font-weight:600;padding:4px 6px 4px 0;border-bottom:1px solid var(--line)}td{padding:6px 6px 6px 0;border-bottom:1px solid #eceded;font-variant-numeric:tabular-nums}td:last-child,th:last-child{text-align:right;padding-right:0}
+td button{border:0;background:none;font:inherit;color:var(--blue);padding:0;cursor:pointer;text-align:left;text-decoration:underline;text-underline-offset:2px}
+#detail{background:var(--soft);border-radius:9px;padding:13px 15px;margin:12px 0}#detail h3{font-size:16px;margin:0 0 2px}#detail svg{width:100%;height:auto;display:block;margin:8px 0}.sat{position:relative;margin:8px 0 6px}.sat img{width:100%;display:block;border-radius:6px;background:#ccd3da;min-height:120px}.sat i{position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px;border:3px solid #fff;border-radius:50%;box-shadow:0 0 0 2px #0008}
+a{color:var(--blue)}[hidden]{display:none!important}
+@media(max-width:860px){html,body{height:auto}body{display:block}#map{height:58vh}aside{border:0;border-top:1px solid var(--line);padding:18px 16px 30px}.key{font-size:12px;padding:6px 9px;left:8px;bottom:8px}h1{font-size:22px}}
+</style></head><body>
+<div id="map"><canvas id="c" tabindex="0" aria-label="Map of central Bangkok with bus stops coloured by the walk to the point straight across the road. The same results are listed in the panel."></canvas>
+<div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button></div>
+<div class="key"><b>Walk to the other side</b><br><i style="background:var(--c1)"></i>under 100 m<br><i style="background:var(--c2)"></i>100–200 m<br><i style="background:var(--c3)"></i>200–400 m<br><i style="background:var(--c4)"></i>over 400 m<span id="k2"></span></div></div>
+<aside><h1>The wrong side of the road</h1>
+<p>Your bus home stops straight across the road. How far do you have to walk to reach it? Here is the answer for <span id="n"></span> bus stops on Bangkok's wide roads.</p>
+<div class="seg" role="group" aria-label="What to show"><button data-m="0">The map says</button><button data-m="1">After a look from above</button><button data-m="2">With new crossings</button><button data-m="3">Place your own</button></div>
+<p id="say"></p><div id="slide" hidden><label for="k"><b id="kn"></b></label><input id="k" type="range" min="0" max="10" value="10"></div>
+<div id="own" hidden><button class="btn" id="undo">Undo</button> <button class="btn" id="clear">Start again</button></div>
+<div class="big"><div><b id="b1"></b><span>stops with a walk over 400 m</span></div><div><b id="b2"></b><span>stops with a walk over 200 m</span></div><div><b id="b3"></b><span>average walk, metres</span></div></div>
+<div id="detail" hidden aria-live="polite"></div><div id="list"></div>
+<h2>How to read this</h2><p class="mute">Each dot is a bus stop on a road with traffic both ways and four or more lanes. The walk goes along the road to the nearest crossing, over, and back to the point opposite. Crossings are painted ones, footbridges, stations and traffic lights.</p>
+<p class="mute">Every stop counts the same, because passenger counts by stop are not public. Satellite pictures cannot show whether a crossing is safe, lit, or usable in a wheelchair. Someone must visit each site before anything is built.</p>
+<p class="mute">Roads, stops and crossings © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Pictures: Esri, Vantor, Earthstar Geographics and the GIS User Community. <a href="https://github.com/TheerawitDev/wrong-side-of-the-road">Code, data and method</a>.</p></aside>
+<script>
+const D=/*DATA*/null;
+const $=q=>document.getElementById(q),cv=$('c'),X=cv.getContext('2d'),css=getComputedStyle(document.documentElement),col=[1,2,3,4].map(i=>css.getPropertyValue('--c'+i).trim());
+let mode=1,k=10,own=[],sel=null,view,W,H,pix;const N=D.stops.length,[bx0,by0,bx1,by1]=D.box;$('n').textContent=N;
+const PL=[['Old town',13.7535,100.4945],['Siam',13.7475,100.5305],['Victory Monument',13.7675,100.5465],['Bang Phlat',13.7905,100.496],['Lumphini Park',13.7315,100.5417],['Khlong Toei',13.7105,100.559],['Thong Lo',13.7325,100.5885],['Din Daeng',13.7665,100.5585],['Thonburi',13.721,100.49],['Bang Sue',13.803,100.533],['Rama IX',13.7625,100.572]];
+const fmt=v=>Math.round(v).toLocaleString('en-US'),esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ll=(x,y)=>[(D.origin[0]+y/D.origin[3]).toFixed(6),(D.origin[1]+x/D.origin[2]).toFixed(6)];
+const built=()=>mode==2?D.plan.slice(0,k):mode==3?own:[];
+function near(){const a=D.stops.map(s=>mode?s[6]:s[5]);for(const c of built()){const p=D.cands[c][3];for(let i=0;i<p.length;i+=2)a[p[i]]=Math.min(a[p[i]],p[i+1])}return a}
+const walk=(a,i)=>2*a[i]+D.stops[i][4];
+let A=near();
+function size(){pix=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*pix;cv.height=H*pix;if(!view)home();draw()}
+function home(){const s=Math.min(W/(bx1-bx0),H/(by1-by0))*.96;view={x:(bx0+bx1)/2,y:(by0+by1)/2,s}}
+const P=(x,y)=>[(x-view.x)*view.s+W/2,(view.y-y)*view.s+H/2],U=(px,py)=>[(px-W/2)/view.s+view.x,view.y-(py-H/2)/view.s];
+function line(a){for(let i=0;i<a.length;i+=2){const q=P(a[i],a[i+1]);i?X.lineTo(...q):X.moveTo(...q)}}
+function draw(){X.setTransform(pix,0,0,pix,0,0);X.fillStyle='#f3f2ee';X.fillRect(0,0,W,H);X.lineCap=X.lineJoin='round';
+ X.strokeStyle='#cfdfe8';X.lineWidth=Math.max(5,230*view.s);X.beginPath();D.river.forEach(line);X.stroke();
+ X.strokeStyle='#c3c5c9';X.lineWidth=Math.max(1,Math.min(9,12*view.s));X.beginPath();D.roads.forEach(line);X.stroke();
+ X.fillStyle='#8a8f99';X.textAlign='center';X.textBaseline='middle';X.font='13px "Segoe UI",system-ui,sans-serif';if(W>520||view.s>.06)for(const[t,la,lo]of PL){const q=P((lo-D.origin[1])*D.origin[2],(la-D.origin[0])*D.origin[3]);X.fillText(t,...q)}
+ const z=view.s>.11;if(z){X.fillStyle='#4a7a5a';for(const c of D.cross){const[a,b]=P(c[0],c[1]);X.fillRect(a-2.5,b-2.5,5,5)}}
+ const r=Math.max(3.2,Math.min(8,3+view.s*22)),o=[...Array(N).keys()].sort((a,b)=>walk(A,a)-walk(A,b));
+ for(const i of o){const w=walk(A,i),c=w<100?0:w<=200?1:w<=400?2:3,[a,b]=P(D.stops[i][0],D.stops[i][1]);X.beginPath();X.arc(a,b,r+(c==3?1.8:c==2?.6:0),0,7);X.fillStyle=col[c];X.fill();X.lineWidth=1;X.strokeStyle='#fff';X.stroke()}
+ if(mode==1)for(const f of D.found){const[a,b]=P(f[0],f[1]);X.beginPath();X.rect(a-4.5,b-4.5,9,9);X.fillStyle='#fff';X.fill();X.lineWidth=2.4;X.strokeStyle='#1b5fa8';X.stroke()}
+ built().forEach((c,i)=>{const[a,b]=P(D.cands[c][0],D.cands[c][1]);X.beginPath();X.arc(a,b,11,0,7);X.fillStyle='#1b5fa8';X.fill();X.lineWidth=2;X.strokeStyle='#fff';X.stroke();X.fillStyle='#fff';X.font='600 12px "Segoe UI",system-ui,sans-serif';X.textAlign='center';X.textBaseline='middle';X.fillText(i+1,a,b+.5)});
+ if(sel){const q=sel.t=='s'?D.stops[sel.i]:sel.t=='l'?D.look[sel.i]:D.cands[sel.i],[a,b]=P(q[0],q[1]);X.beginPath();X.arc(a,b,17,0,7);X.lineWidth=3;X.strokeStyle='#22252b';X.stroke()}}
+function saved(){let s=0;D.stops.forEach((q,i)=>s+=2*(q[6]-A[i]));return s}
+function say(){const a=[...A.keys()].map(i=>walk(A,i));$('b1').textContent=a.filter(v=>v>400).length;$('b2').textContent=a.filter(v=>v>200).length;$('b3').textContent=fmt(a.reduce((p,c)=>p+c,0)/N);
+ document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==mode));$('slide').hidden=mode!=2;$('own').hidden=mode!=3;cv.classList.toggle('pick',mode==3);
+ $('kn').textContent=k+(k==1?' new crossing':' new crossings');
+ $('k2').innerHTML=(mode==1?'<br><i style="background:#fff;border:2.5px solid #1b5fa8;border-radius:0"></i>crossing missing from the map':mode>1?'<br><i style="background:#1b5fa8"></i>new crossing':'')+(view&&view.s>.11?'<br><i style="background:#4a7a5a;border-radius:0;width:8px;height:8px;margin:0 9px 0 2px;border:0"></i>crossing on the map':'');
+ const h=D.stops.filter((q,i)=>q[6]-A[i]>25).length;
+ $('say').textContent=mode==0?'This uses OpenStreetMap alone. Much of the problem you see here is not real: people have not drawn every crossing.':mode==1?`Satellite pictures of the worst stretches showed ${D.found.length} crossings that the map does not have. They are the blue squares. Dark dots that remain are real gaps, or roads hidden from above.`:mode==2?`${k==10?"No other ten sites save more walking, among the roads that could be checked.":k?"These are the first of the ten sites.":"Move the slider to add crossings."} ${h} stops get a shorter walk.`:own.length?`${own.length} placed. You saved ${fmt(saved())} m. The best possible with ${own.length} is ${fmt(D.best[own.length])} m, so you have ${Math.min(100,Math.round(100*saved()/D.best[own.length]))}%.`:'Click a road to put a crossing there. You have ten. Can you match the computer?';
+ list()}
+function list(){let h='';if(mode==2&&k){h='<h2>The sites, best first</h2><table><tr><th>Site</th><th>Stops</th><th>Metres saved</th></tr>'+D.plan.slice(0,k).map((c,i)=>{const p=D.cands[c][3];let n=0,s=0;for(let j=0;j<p.length;j+=2)if(Math.abs(A[p[j]]-p[j+1])<1&&D.stops[p[j]][6]-p[j+1]>25){n++;s+=2*(D.stops[p[j]][6]-p[j+1])}return`<tr><td>${i+1}. <button data-c="${c}">${esc(D.roadof[i])}</button></td><td>${n}</td><td>${fmt(s)}</td></tr>`}).join('')+'</table>'}
+ if(mode==1){const w=[...A.keys()].sort((a,b)=>walk(A,b)-walk(A,a)).slice(0,8);h='<h2>The longest walks</h2><table><tr><th>Road</th><th>Metres</th></tr>'+w.map(i=>`<tr><td><button data-s="${i}">${esc(D.stops[i][3])}</button>${D.stops[i][2]?'<br><span class="mute">'+esc(D.stops[i][2])+'</span>':''}</td><td>${fmt(walk(A,i))}</td></tr>`).join('')+'</table>';
+ h+='<h2>Look here first</h2><p class="mute">Flyovers, train lines or trees hide these roads from above. A crossing may already be there, so they are left out of the plan. One visit would settle each.</p><table><tr><th>Road</th><th>Could save, metres</th></tr>'+D.look.map((q,i)=>`<tr><td><button data-l="${i}">${esc(q[2])}</button></td><td>${fmt(q[3])}</td></tr>`).join('')+'</table>'}
+ $('list').innerHTML=h}
+function sat(x,y){const[la,lo]=ll(x,y),m=(a,b)=>[b*20037508.34/180,Math.log(Math.tan((90+ +a)*Math.PI/360))/Math.PI*20037508.34],[p,q]=m(la,lo),w=78,h=48;
+ return`<div class="sat"><img alt="Satellite picture of the site, about 150 m wide" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=${p-w},${q-h},${p+w},${q+h}&bboxSR=3857&imageSR=3857&size=490,302&format=jpg&f=image"><i></i></div><a target="_blank" rel="noopener" href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${la},${lo}">Look from the street</a>`}
+function detail(){const e=$('detail');e.hidden=!sel;if(!sel)return;
+ if(sel.t=='s'){const s=D.stops[sel.i],w=walk(A,sel.i),a=A[sel.i],min=w/72,L=Math.max(24,Math.min(250,a*.42));
+ e.innerHTML=`<h3>${esc(s[2]||'Bus stop')}</h3><div class="mute">${esc(s[3])}</div><svg viewBox="0 0 340 92" role="img" aria-label="Walk ${fmt(a)} metres along the road, ${s[4]} across, ${fmt(a)} back"><rect x="0" y="26" width="340" height="40" fill="#c3c5c9"/><path d="M0 46H340" stroke="#fff" stroke-width="2" stroke-dasharray="10 8"/><g stroke="#fff" stroke-width="4">${[0,1,2,3,4].map(i=>`<path d="M${30+L-8} ${30+i*8}h16"/>`).join('')}</g><path d="M30 18H${30+L}V74H36" fill="none" stroke="#1b5fa8" stroke-width="3"/><path d="M40 68l-8 6 8 6" fill="none" stroke="#1b5fa8" stroke-width="3"/><circle cx="30" cy="18" r="6" fill="#7d1d0c"/><circle cx="24" cy="74" r="5" fill="#fff" stroke="#7d1d0c" stroke-width="3"/><text x="${L>150?30+L/2:42+L}" y="${L>150?13:16}" text-anchor="${L>150?'middle':'start'}" font-size="13" fill="#22252b">${fmt(a)} m to a crossing</text></svg><b>${fmt(w)} m to cross a ${s[4]} m road</b>, about ${min<1.5?'a minute':Math.round(min)+' minutes'} on foot.${sat(s[0],s[1])}`}
+ else if(sel.t=='l'){const q=D.look[sel.i];e.innerHTML=`<h3>${esc(q[2])}</h3><div class="mute">Not settled from above</div>${sat(q[0],q[1])}`}
+ else{const c=D.cands[sel.i],p=c[3];let t='';for(let i=0;i<p.length;i+=2){const s=D.stops[p[i]];if(s[6]-p[i+1]>25&&A[p[i]]==p[i+1])t+=`<tr><td>${esc(s[2]||'Unnamed stop')}</td><td>${fmt(2*s[6]+s[4])} → <b>${fmt(2*p[i+1]+s[4])}</b></td></tr>`}
+ const i=D.stops[p[0]];e.innerHTML=`<h3>${esc(i[3])}</h3><div class="mute">${ll(c[0],c[1]).join(', ')}</div>${sat(c[0],c[1])}<table><tr><th>Bus stop</th><th>Walk across, metres</th></tr>${t}</table>`}}
+function all(){A=near();say();draw();detail()}
+function go(q,s=.45){view.x=q[0];view.y=q[1];view.s=Math.max(view.s,s)}
+function setMode(m){mode=m;sel=null;all()}
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>setMode(+b.dataset.m));
+$('k').oninput=e=>{k=+e.target.value;if(sel&&sel.t=='c')sel=null;all()};$('undo').onclick=()=>{own.pop();sel=null;all()};$('clear').onclick=()=>{own=[];sel=null;all()};
+$('list').onclick=e=>{const d=e.target.dataset;if(d.c){sel={t:'c',i:+d.c};go(D.cands[d.c])}else if(d.s){sel={t:'s',i:+d.s};go(D.stops[d.s])}else if(d.l){sel={t:'l',i:+d.l};go(D.look[d.l])}else return;all();$('detail').scrollIntoView({block:'nearest'})};
+function zoom(f,px=W/2,py=H/2){const[a,b]=U(px,py);view.s=Math.max(.02,Math.min(2.5,view.s*f));const[c,d]=U(px,py);view.x+=a-c;view.y+=b-d;draw();say()}
+$('zi').onclick=()=>zoom(1.6);$('zo').onclick=()=>zoom(1/1.6);cv.addEventListener('wheel',e=>{e.preventDefault();const r=cv.getBoundingClientRect();zoom(Math.exp(-e.deltaY*.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+const pt=new Map();let moved=0,gap=0;
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);pt.set(e.pointerId,[e.offsetX,e.offsetY]);if(pt.size==1)moved=0;gap=0};
+cv.onpointermove=e=>{const o=pt.get(e.pointerId);if(!o)return;const n=[e.offsetX,e.offsetY];pt.set(e.pointerId,n);if(pt.size==1){moved+=Math.hypot(n[0]-o[0],n[1]-o[1]);if(moved>5){view.x-=(n[0]-o[0])/view.s;view.y+=(n[1]-o[1])/view.s;draw()}}else{moved=99;const[a,b]=[...pt.values()],g=Math.hypot(a[0]-b[0],a[1]-b[1]);if(gap)zoom(g/gap,(a[0]+b[0])/2,(a[1]+b[1])/2);gap=g}};
+cv.onpointercancel=e=>pt.delete(e.pointerId);
+cv.onpointerup=e=>{pt.delete(e.pointerId);if(moved>5||pt.size)return;tap(e.offsetX,e.offsetY)};
+function closest(L,x,y,max){let b=-1,m=max/view.s;L.forEach((q,i)=>{const d=Math.hypot(q[0]-x,q[1]-y);if(d<m){m=d;b=i}});return b}
+function tap(px,py){const[x,y]=U(px,py);
+ if(mode==3){if(own.length>=10)return;const c=closest(D.cands,x,y,22);if(c<0){$('say').textContent='No long walk to shorten there. Try near a dark dot.';return}if(D.cands[c][2]){$('say').textContent='This stretch is hidden from above, so nobody can tell yet whether it has a crossing. Try another.';return}own.push(c);sel=null;all();return}
+ const b=built(),j=closest(b.map(c=>D.cands[c]),x,y,14);if(j>=0)sel={t:'c',i:b[j]};else{const i=closest(D.stops,x,y,16);sel=i<0?null:{t:'s',i}}all()}
+cv.onkeydown=e=>{const d={ArrowLeft:[-60,0],ArrowRight:[60,0],ArrowUp:[0,60],ArrowDown:[0,-60]}[e.key];if(d){view.x+=d[0]/view.s;view.y+=d[1]/view.s;draw();e.preventDefault()}else if(e.key=='+'||e.key=='=')zoom(1.4);else if(e.key=='-')zoom(1/1.4)};
+new ResizeObserver(size).observe($('map'));size();all();
+</script></body></html>
