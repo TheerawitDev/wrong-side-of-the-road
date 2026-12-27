@@ -5,7 +5,7 @@
 :root{--ink:#22252b;--mute:#5c626d;--line:#d8dade;--bg:#f3f2ee;--card:#fff;--blue:#1b5fa8;--soft:#e8f0f8;--c1:#f2cf9f;--c2:#e79a4c;--c3:#c9541c;--c4:#7d1d0c}
 *{box-sizing:border-box}html,body{height:100%}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif;display:grid;grid-template-columns:minmax(0,1fr) 400px}
 #map{position:relative;overflow:hidden;min-height:0}canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}canvas.pick{cursor:crosshair}
-aside{background:var(--card);border-left:1px solid var(--line);overflow-y:auto;padding:22px 22px 30px}h1{font-size:25px;line-height:1.15;margin:0 0 8px}h2{font-size:16px;margin:22px 0 6px}
+aside{background:var(--card);border-left:1px solid var(--line);overflow-y:auto;padding:22px 22px 30px}h1{font-size:30px;letter-spacing:-.01em;line-height:1.15;margin:0 0 8px}h2{font-size:16px;margin:22px 0 6px}
 p{margin:0 0 10px}.mute{color:var(--mute);font-size:14px}.seg{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #aab1bc;border-radius:8px;overflow:hidden;margin:14px 0 12px}
 .seg button{border:0;border-right:1px solid #aab1bc;background:#fff;font:600 13px/1.25 inherit;font-family:inherit;padding:9px 5px;color:var(--ink);cursor:pointer}.seg button:last-child{border:0}.seg button[aria-pressed=true]{background:var(--blue);color:#fff}
 .big{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin:12px 0}.big b{display:block;font-size:26px;line-height:1.15}.big span{font-size:13px;color:var(--mute);line-height:1.3;display:block}
@@ -21,13 +21,13 @@ a{color:var(--blue)}[hidden]{display:none!important}
 <div id="map"><canvas id="c" tabindex="0" aria-label="Map of central Bangkok with bus stops coloured by the walk to the point straight across the road. The same results are listed in the panel."></canvas>
 <div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button></div>
 <div class="key"><b>Walk to the other side</b><br><i style="background:var(--c1)"></i>under 100 m<br><i style="background:var(--c2)"></i>100–200 m<br><i style="background:var(--c3)"></i>200–400 m<br><i style="background:var(--c4)"></i>over 400 m<span id="k2"></span></div></div>
-<aside><h1>The wrong side of the road</h1>
-<p>Your bus home stops straight across the road. How far do you have to walk to reach it? Here is the answer for <span id="n"></span> bus stops on Bangkok's wide roads.</p>
+<aside><p style="font-weight:600;margin:0 0 6px">The wrong side of the road</p><h1>Your bus home stops just across the road. How far is the walk?</h1>
+<p>At one stop in Bangkok it is 1,244 metres to cross a road 20 metres wide. It is circled on the map. Here are all <span id="n"></span> stops on the city's wide roads.</p>
 <div class="seg" role="group" aria-label="What to show"><button data-m="0">The map says</button><button data-m="1">After a look from above</button><button data-m="2">With new crossings</button><button data-m="3">Place your own</button></div>
 <p id="say"></p><div id="slide" hidden><label for="k"><b id="kn"></b></label><input id="k" type="range" min="0" max="10" value="10"></div>
 <div id="own" hidden><button class="btn" id="undo">Undo</button> <button class="btn" id="clear">Start again</button></div>
-<div class="big"><div><b id="b1"></b><span>stops with a walk over 400 m</span></div><div><b id="b2"></b><span>stops with a walk over 200 m</span></div><div><b id="b3"></b><span>average walk, metres</span></div></div>
-<div id="detail" hidden aria-live="polite"></div><div id="list"></div>
+<div id="detail" hidden aria-live="polite"></div><div class="big"><div><b id="b1"></b><span>stops with a walk over 400 m</span></div><div><b id="b2"></b><span>stops with a walk over 200 m</span></div><div><b id="b3"></b><span>average walk, metres</span></div></div>
+<div id="list"></div>
 <h2>How to read this</h2><p class="mute">Each dot is a bus stop on a road with traffic both ways and four or more lanes. The walk goes along the road to the nearest crossing, over, and back to the point opposite. Crossings are painted ones, footbridges, stations and traffic lights.</p>
 <p class="mute">Every stop counts the same, because passenger counts by stop are not public. Satellite pictures cannot show whether a crossing is safe, lit, or usable in a wheelchair. Someone must visit each site before anything is built.</p>
 <p class="mute">Roads, stops and crossings © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Pictures: Esri, Vantor, Earthstar Geographics and the GIS User Community. <a href="https://github.com/TheerawitDev/wrong-side-of-the-road">Code, data and method</a>.</p></aside>
@@ -94,5 +94,5 @@ function tap(px,py){const[x,y]=U(px,py);
  if(mode==3){if(own.length>=10)return;const c=closest(D.cands,x,y,22);if(c<0){$('say').textContent='No long walk to shorten there. Try near a dark dot.';return}if(D.cands[c][2]){$('say').textContent='This stretch is hidden from above, so nobody can tell yet whether it has a crossing. Try another.';return}own.push(c);sel=null;all();return}
  const b=built(),j=closest(b.map(c=>D.cands[c]),x,y,14);if(j>=0)sel={t:'c',i:b[j]};else{const i=closest(D.stops,x,y,16);sel=i<0?null:{t:'s',i}}all()}
 cv.onkeydown=e=>{const d={ArrowLeft:[-60,0],ArrowRight:[60,0],ArrowUp:[0,60],ArrowDown:[0,-60]}[e.key];if(d){view.x+=d[0]/view.s;view.y+=d[1]/view.s;draw();e.preventDefault()}else if(e.key=='+'||e.key=='=')zoom(1.4);else if(e.key=='-')zoom(1/1.4)};
-new ResizeObserver(size).observe($('map'));size();all();
+sel={t:'s',i:[...A.keys()].reduce((a,b)=>walk(A,b)>walk(A,a)?b:a)};new ResizeObserver(size).observe($('map'));size();all();
 </script></body></html>
